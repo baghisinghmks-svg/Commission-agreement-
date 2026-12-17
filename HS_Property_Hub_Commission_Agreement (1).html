@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HS Property Hub | Brokerage Commission Agreement</title>
+<style>
+:root{--navy:#10213b;--gold:#c89b3c;--bg:#f2f4f7;--ink:#172334;--line:#cbd3df}
+*{box-sizing:border-box}
+body{margin:0;padding:14px;background:var(--bg);font-family:Arial,"Noto Sans Gurmukhi",sans-serif;color:var(--ink)}
+.wrap{max-width:850px;margin:auto;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 5px 24px #10213b18}
+header{background:var(--navy);color:white;padding:24px;border-bottom:5px solid var(--gold)}
+.brand{color:#f1cd7c;font-size:13px;font-weight:bold;letter-spacing:2px}
+h1{font-size:23px;margin:9px 0}
+.sub{font-size:13px;color:#d8e1ee}
+main{padding:22px}
+.notice{background:#fff8e8;border:1px solid #ead49c;padding:12px;border-radius:8px;font-size:13px;line-height:1.55}
+h2{font-size:16px;color:var(--navy);border-bottom:1px solid #e5e9ef;padding-bottom:8px;margin:24px 0 13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.field{min-width:0}
+.full{grid-column:1/-1}
+label{display:block;font-size:12px;font-weight:bold;margin-bottom:6px;color:#344054}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:7px;font-size:14px;background:#fff;color:var(--ink)}
+textarea{min-height:75px;resize:vertical}
+p{line-height:1.6;font-size:14px}
+.clause{border:1px solid #e3e8ef;padding:14px;border-radius:8px;background:#fcfcfd}
+.signature-box{border:1px solid var(--line);border-radius:8px;padding:10px;background:#fff}
+canvas{width:100%;height:145px;display:block;touch-action:none;border:1px dashed #9aa6b6;border-radius:6px;background:#fff}
+.sig-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:7px}
+button{border:0;border-radius:8px;padding:12px 15px;font-weight:bold;cursor:pointer;font-size:14px}
+.primary{background:var(--navy);color:white}.gold{background:var(--gold);color:#171717}.light{background:#e9edf3;color:#182230}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+.small{font-size:11px;color:#667085;line-height:1.5}
+footer{text-align:center;background:#f8f9fb;padding:14px;font-size:12px;color:#667085}
+@media(max-width:600px){body{padding:6px}main{padding:14px}.grid{grid-template-columns:1fr}.full{grid-column:auto}h1{font-size:20px}}
+@media print{body{padding:0;background:#fff}.wrap{box-shadow:none}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}.actions,.sig-actions{display:none}input,select,textarea{border:0;border-bottom:1px solid #aaa;border-radius:0;padding:5px 0}canvas{border:1px solid #999}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div class="brand">HS PROPERTY HUB</div>
+ <h1>PROPERTY DEALING & BROKERAGE COMMISSION AGREEMENT</h1>
+ <div class="sub">Property Transaction • Brokerage Terms • Digital Signature Record</div>
+</header>
+<main>
+<div class="notice"><b>ਧਿਆਨ ਦਿਓ / Please note:</b> ਇਹ ਇੱਕ brokerage commission agreement ਦਾ draft ਹੈ। ਸਾਈਨ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸਾਰੀਆਂ ਖਾਲੀ ਥਾਵਾਂ ਭਰੋ, ਕਮਿਸ਼ਨ ਕਿਸ ਪਾਰਟੀ ਤੋਂ ਲੈਣਾ ਹੈ ਸਪਸ਼ਟ ਕਰੋ ਅਤੇ ਸਥਾਨਕ ਵਕੀਲ ਤੋਂ ਕਾਨੂੰਨੀ ਜਾਂਚ ਕਰਵਾਓ। ਇਹ HTML signature ਆਪਣੇ ਆਪ ਵਿੱਚ Aadhaar eSign ਜਾਂ DSC ਵਰਗੀ certified digital signature ਨਹੀਂ ਹੈ।</div>
+
+<h2>1. Agreement Details</h2>
+<div class="grid">
+ <div class="field"><label>Agreement Date</label><input type="date" id="agreementDate"></div>
+ <div class="field"><label>Place / City</label><input id="place" placeholder="e.g. Sri Muktsar Sahib, Punjab"></div>
+</div>
+
+<h2>2. Property Details</h2>
+<div class="grid">
+ <div class="field"><label>Property Type</label><select id="propertyType"><option value="">Select</option><option>Residential House</option><option>Residential Plot</option><option>Commercial Property</option><option>Agricultural Land</option><option>Other</option></select></div>
+ <div class="field"><label>Property Area / Size</label><input id="area" placeholder="e.g. 5 Marla / 150 Sq. Yards"></div>
+ <div class="field full"><label>Complete Property Address</label><textarea id="address" placeholder="Street, colony, city, district, state"></textarea></div>
+ <div class="field"><label>Agreed Sale Consideration (₹)</label><input id="salePrice" type="number" min="0" step="0.01" placeholder="Enter agreed sale value"></div>
+ <div class="field"><label>Property / Reference ID (Optional)</label><input id="propertyId" placeholder="Internal reference"></div>
+</div>
+
+<h2>3. Buyer Details</h2>
+<div class="grid">
+ <div class="field"><label>Buyer Full Name</label><input id="buyerName"></div>
+ <div class="field"><label>Buyer Mobile Number</label><input id="buyerPhone" type="tel"></div>
+ <div class="field full"><label>Buyer Address</label><textarea id="buyerAddress"></textarea></div>
+</div>
+
+<h2>4. Seller Details</h2>
+<div class="grid">
+ <div class="field"><label>Seller Full Name</label><input id="sellerName"></div>
+ <div class="field"><label>Seller Mobile Number</label><input id="sellerPhone" type="tel"></div>
+ <div class="field full"><label>Seller Address</label><textarea id="sellerAddress"></textarea></div>
+</div>
+
+<h2>5. Broker / Consultant Details</h2>
+<div class="grid">
+ <div class="field"><label>Consultant / Firm</label><input id="brokerName" value="HS Property Hub"></div>
+ <div class="field"><label>Contact Number</label><input id="brokerPhone" value="9814971782"></div>
+</div>
+
+<h2>6. Brokerage / Commission Terms</h2>
+<div class="clause">
+ <p><b>Commission rate:</b> The parties agree that brokerage commission will be calculated at the following rate on the final sale consideration:</p>
+ <div class="grid">
+  <div class="field"><label>Buyer Commission (%)</label><input id="buyerRate" type="number" min="0" max="100" step="0.01" value="1"></div>
+  <div class="field"><label>Seller Commission (%)</label><input id="sellerRate" type="number" min="0" max="100" step="0.01" value="1"></div>
+  <div class="field"><label>Who will pay commission?</label><select id="payer"><option>Buyer and Seller as stated above</option><option>Buyer only</option><option>Seller only</option><option>As separately agreed in writing</option></select></div>
+  <div class="field"><label>Commission payment due</label><select id="due"><option>On execution of Agreement to Sell</option><option>On receipt of token / advance</option><option>At the time of sale deed / registry</option><option>Other – specify below</option></select></div>
+ </div>
+ <p><b>Calculated commission (illustrative):</b></p>
+ <div class="grid">
+  <div><label>Buyer commission amount</label><input id="buyerAmount" readonly></div>
+  <div><label>Seller commission amount</label><input id="sellerAmount" readonly></div>
+ </div>
+ <p class="small">Amounts are calculated from the sale consideration entered above. The percentage fields can be changed before signing. Clarify whether GST, if applicable, is additional and record it below.</p>
+</div>
+<div class="grid" style="margin-top:13px">
+ <div class="field full"><label>Other agreed terms / GST / payment instructions</label><textarea id="otherTerms" placeholder="Write any additional mutually agreed terms. If GST is applicable, specify clearly."></textarea></div>
+</div>
+
+<h2>7. Agreement & Acknowledgement</h2>
+<div class="clause">
+ <p>We, the undersigned Buyer and Seller, acknowledge that HS Property Hub / the above-named consultant has introduced, referred, shown or facilitated the above property transaction, as applicable.</p>
+ <p>We confirm that we have read and understood the brokerage percentage and payment terms recorded in this agreement. We agree to pay the brokerage commission stated against our respective names, subject to the terms written above and applicable law.</p>
+ <p>All property particulars, ownership, title, approvals, encumbrances, dues and transaction documents must be independently verified by the parties and their legal/financial advisers. The consultant does not guarantee title or legal status unless separately agreed in writing.</p>
+ <p><b>Buyer acknowledgement:</b> I have read and agree to the buyer-side commission terms entered above.</p>
+ <p><b>Seller acknowledgement:</b> I have read and agree to the seller-side commission terms entered above.</p>
+</div>
+
+<h2>8. Digital Signatures</h2>
+<div class="grid">
+ <div class="field">
+  <label>Buyer Signature (draw with finger or mouse)</label>
+  <div class="signature-box"><canvas id="buyerSign"></canvas><div class="sig-actions"><button class="light" type="button" onclick="clearSig('buyerSign')">Clear</button></div></div>
+  <label style="margin-top:8px">Buyer Signatory Name</label><input id="buyerSignName" placeholder="Type full name">
+  <label style="margin-top:8px">Signing Date</label><input id="buyerSignDate" type="date">
+ </div>
+ <div class="field">
+  <label>Seller Signature (draw with finger or mouse)</label>
+  <div class="signature-box"><canvas id="sellerSign"></canvas><div class="sig-actions"><button class="light" type="button" onclick="clearSig('sellerSign')">Clear</button></div></div>
+  <label style="margin-top:8px">Seller Signatory Name</label><input id="sellerSignName" placeholder="Type full name">
+  <label style="margin-top:8px">Signing Date</label><input id="sellerSignDate" type="date">
+ </div>
+ <div class="field full">
+  <label>Broker / Consultant Signature</label>
+  <div class="signature-box"><canvas id="brokerSign"></canvas><div class="sig-actions"><button class="light" type="button" onclick="clearSig('brokerSign')">Clear</button></div></div>
+  <label style="margin-top:8px">Broker Signatory Name</label><input id="brokerSignName" value="HS Property Hub">
+  <label style="margin-top:8px">Signing Date</label><input id="brokerSignDate" type="date">
+ </div>
+</div>
+<p class="small">Signature panels capture a drawn signature image on this device. For stronger identity verification and legally recognised electronic execution, use a suitable eSign / Digital Signature Certificate (DSC) service and obtain legal advice. Each party should receive and retain the final signed copy.</p>
+
+<div class="actions">
+ <button class="primary" type="button" onclick="window.print()">Print / Save PDF</button>
+ <button class="gold" type="button" onclick="shareWhatsApp()">Share draft on WhatsApp</button>
+ <button class="light" type="button" onclick="downloadData()">Download form data</button>
+ <button class="light" type="button" onclick="resetForm()">Clear Form</button>
+</div>
+</main>
+<footer><b>HS PROPERTY HUB</b><br>Professional Property & Auction Assistance<br>Contact: 9814971782</footer>
+</div>
+<script>
+const ids=['agreementDate','place','propertyType','area','address','salePrice','propertyId','buyerName','buyerPhone','buyerAddress','sellerName','sellerPhone','sellerAddress','brokerName','brokerPhone','buyerRate','sellerRate','payer','due','otherTerms','buyerSignName','buyerSignDate','sellerSignName','sellerSignDate','brokerSignName','brokerSignDate'];
+function val(id){return document.getElementById(id).value}
+function updateAmounts(){
+ const price=Number(val('salePrice'))||0, br=Number(val('buyerRate'))||0, sr=Number(val('sellerRate'))||0;
+ document.getElementById('buyerAmount').value='₹ '+(price*br/100).toLocaleString('en-IN',{maximumFractionDigits:2});
+ document.getElementById('sellerAmount').value='₹ '+(price*sr/100).toLocaleString('en-IN',{maximumFractionDigits:2});
+}
+['salePrice','buyerRate','sellerRate'].forEach(id=>document.getElementById(id).addEventListener('input',updateAmounts));
+function setupCanvas(id){
+ const c=document.getElementById(id),ctx=c.getContext('2d');let drawing=false,hasInk=false;
+ function resize(){
+  const ratio=window.devicePixelRatio||1,rect=c.getBoundingClientRect();
+  const old=hasInk?c.toDataURL():null;c.width=rect.width*ratio;c.height=145*ratio;ctx.setTransform(ratio,0,0,ratio,0,0);
+  ctx.lineWidth=2;ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle='#14243b';
+  if(old){const im=new Image();im.onload=()=>ctx.drawImage(im,0,0,rect.width,145);im.src=old;}
+ }
+ resize();window.addEventListener('resize',resize);
+ function pos(e){const r=c.getBoundingClientRect();return {x:e.clientX-r.left,y:e.clientY-r.top}}
+ c.addEventListener('pointerdown',e=>{drawing=true;hasInk=true;c.setPointerCapture(e.pointerId);const p=pos(e);ctx.beginPath();ctx.moveTo(p.x,p.y)});
+ c.addEventListener('pointermove',e=>{if(!drawing)return;const p=pos(e);ctx.lineTo(p.x,p.y);ctx.stroke()});
+ ['pointerup','pointercancel','pointerleave'].forEach(ev=>c.addEventListener(ev,()=>drawing=false));
+}
+['buyerSign','sellerSign','brokerSign'].forEach(setupCanvas);
+function clearSig(id){const c=document.getElementById(id),ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height)}
+function shareWhatsApp(){
+ const message='HS PROPERTY HUB – BROKERAGE COMMISSION AGREEMENT DRAFT\n'+
+ 'Property: '+val('address')+'\nSale consideration: ₹'+val('salePrice')+
+ '\nBuyer: '+val('buyerName')+' | '+val('buyerPhone')+
+ '\nSeller: '+val('sellerName')+' | '+val('sellerPhone')+
+ '\nBuyer commission: '+val('buyerRate')+'% (₹'+(Number(val('salePrice'))*Number(val('buyerRate'))/100)+')'+
+ '\nSeller commission: '+val('sellerRate')+'% (₹'+(Number(val('salePrice'))*Number(val('sellerRate'))/100)+')'+
+ '\nPayment due: '+val('due')+'\n\nPlease review and sign the complete agreement. This WhatsApp text is only a summary; it is not the signed agreement.';
+ window.open('https://wa.me/?text='+encodeURIComponent(message),'_blank');
+}
+function downloadData(){
+ const data={};ids.forEach(id=>data[id]=val(id));
+ ['buyerSign','sellerSign','brokerSign'].forEach(id=>data[id+'Image']=document.getElementById(id).toDataURL('image/png'));
+ const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=url;a.download='HS-Property-Hub-Commission-Agreement-Data.json';a.click();URL.revokeObjectURL(url);
+}
+function resetForm(){if(confirm('Clear all entered details and signatures?')){document.querySelectorAll('input,textarea').forEach(e=>{if(e.id==='brokerName')e.value='HS Property Hub';else if(e.id==='brokerPhone')e.value='9814971782';else if(e.id==='buyerRate'||e.id==='sellerRate')e.value='1';else e.value=''});document.querySelectorAll('select').forEach(e=>e.selectedIndex=0);['buyerSign','sellerSign','brokerSign'].forEach(clearSig);updateAmounts();}}
+document.getElementById('agreementDate').value=new Date().toISOString().slice(0,10);
+updateAmounts();
+</script>
+</body>
+</html>
